@@ -253,6 +253,12 @@
             <label class="check-item"><input type="checkbox" value="Unit Visually Inspected"><span>Unit Visually Inspected</span></label>
             <label class="check-item"><input type="checkbox" value="Mesh and Ducting Removed, Spray Dust Cleaned from Both Sides of Unit"><span>Mesh and Ducting Removed, Spray Dust Cleaned from Both Sides of Unit</span></label>
             <label class="check-item"><input type="checkbox" value="Plugs checked for loose connections"><span>Plugs checked for loose connections</span></label>
+            <div class="photo-field" data-photo-key="extractionFan">
+              <div class="photo-field-label">Photo – Extraction Fan Condition <span class="req">*</span></div>
+              <input type="file" accept="image/*" capture="environment" class="photo-input" id="photo_extractionFan">
+              <label for="photo_extractionFan" class="photo-btn">📷 Take / Choose Photo</label>
+              <img class="photo-preview" id="preview_extractionFan">
+            </div>
           </div>
         </div>
         <div class="field">
@@ -511,6 +517,7 @@ function setupPhotoField(key) {
 const REQUIRED_PHOTOS = [
   { key: 'turbineFiltersInternal', label: 'Turbine – Filters Internal photo', step: 2 },
   { key: 'turbineFiltersExternal', label: 'Turbine – Filters External photo', step: 2 },
+  { key: 'extractionFan', label: 'Extraction Fan – Condition photo', step: 3 },
   { key: 'vacuumFilters', label: 'Festool Vacuum – Filters photo', step: 4 },
   { key: 'respiratorFilters', label: 'Respirator – Filters photo', step: 4 },
   { key: 'toolboxBefore', label: 'Tool Box – Before photo', step: 5 },
